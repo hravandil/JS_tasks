@@ -1,0 +1,21 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.str {
+    display: flex;
+    margin-top: 100px;
+    align-items: center;
+}
+input[type = "text"] {
+    height: 200px;
+    width: 400px;
+    font-size: 40px;
+}
+input[type = "submit"] {
+    height: 100px;
+    width: 200px;
+    font-size: 20px;
+    margin-left: 50px;
+}

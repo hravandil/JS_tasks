@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.str {
+    display: flex;
+}
+input {
+    height: 200px;
+    width: 400px;
+    font-size: 40px;
+    margin-left: 40px;
+}
+.block1 {
+    font-size: 30px;
+    height: 400px;
+    width: 800px;
+}
+.str2 {
+    display: flex;
+}
+#iterations {
+    font-size: 30px;
+}
